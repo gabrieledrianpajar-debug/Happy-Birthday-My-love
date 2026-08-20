@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Wifeyy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Great+Vibes&family=Manrope:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="love-scene">
+      <div class="background-hearts" aria-hidden="true"></div>
+      <audio id="backgroundMusic" loop preload="metadata">
+        <source src="music/nothing-bruno-major.mp4" type="audio/mp4" />
+      </audio>
+      <div class="music-controls">
+        <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music">♫ Music</button>
+        <label class="volume-control" for="musicVolume">
+          <span aria-hidden="true">🔊</span>
+          <input id="musicVolume" type="range" min="0" max="100" value="55" aria-label="Music volume" />
+        </label>
+      </div>
+      <div class="flower-storm" id="flowerStorm" aria-hidden="true"></div>
+      <section class="gift-lock" id="giftLock" aria-hidden="true" aria-labelledby="giftTitle">
+      <div class="gift-card">
+        <div class="lock-orb" aria-hidden="true"><span class="lock-icon" id="lockIcon">🔒</span></div>
+        <h2 id="giftTitle">🎁 Special Surprise 🎁</h2>
+        <p class="gift-subtitle" id="giftSubtitle">Enter your birthdate to unlock your gift!</p>
+        <label for="giftDate">Your birthdate</label>
+        <input id="giftDate" type="date" autocomplete="bday" aria-describedby="giftFeedback" />
+        <button class="unlock-button" id="unlockButton" type="button">Unlock My Gift</button>
+        <p class="gift-feedback" id="giftFeedback" aria-live="polite"></p>
+        <div class="card-sparkles" aria-hidden="true">✦ &nbsp; ♥ &nbsp; ✦</div>
+        <p class="gift-footer">✨ crafted with 💗 just for you ✨</p>
+        <div class="unlock-particles" id="unlockParticles" aria-hidden="true"></div>
+        </div>
+      </section>
+      <section class="love-letter-section" id="loveLetterSection" aria-labelledby="letterSceneTitle">
+        <div class="letter-scene-inner">
+          <p class="chapter-icon">💌</p>
+          <h2 id="letterSceneTitle">A little something for you...</h2>
+          <p class="letter-scene-note">There's something I want to tell you...</p>
+          <button class="love-envelope" id="loveEnvelope" type="button" aria-expanded="false" aria-label="Open your love letter">
+            <span class="love-letter-paper">
+              <!-- ========================================= -->
+              <!-- PERSONAL LOVE LETTER — EDIT THIS -->
+              <!-- ========================================= -->
+              <span class="letter-title">For You, My Love 💗</span>
+              <span class="letter-paragraph"><strong>Happy Birthday to the love of my life. ❤️</strong></span>
+              <span class="letter-paragraph">Today is such a special day because it’s the day the person who means so much to me was born. I honestly don’t know how to put into words how grateful I am to have you in my life. You have become such an important part of my world, and every moment I get to spend with you is something I treasure.</span>
+              <span class="letter-paragraph">I want you to know that I love you more than words can ever explain. I love your smile, your laugh, your little ways, and even the things you might think are ordinary about yourself. To me, you are incredibly special. You make my days happier, my worries lighter, and my life so much more meaningful just by being you.</span>
+              <span class="letter-paragraph">On your birthday, I wish you all the happiness your heart can hold. I hope you achieve every dream you have and that you never forget how loved, appreciated, and precious you are. Whenever life gets difficult, I hope you remember that there will always be someone cheering for you, believing in you, and wanting to see you happy.</span>
+              <span class="letter-paragraph">Thank you for letting me be part of your life. Thank you for every laugh, every conversation, every memory, and every little moment we’ve shared. I’m grateful for all of it, and I hope we can make so many more beautiful memories together.</span>
+              <span class="letter-paragraph"><strong>Happy birthday, my love. ❤️</strong> I hope today reminds you just how special you are to me. No matter how many birthdays come and go, I’ll always be thankful that you were born and that somehow, our paths crossed.</span>
+              <span class="letter-paragraph"><strong>I love you with all my heart. Happy birthday, my love. ❤️🎂</strong></span>
+              <span class="letter-paragraph">Love, from the first date of ours, that time I knew that you were special. I knew you were the one I was looking for, the person I would want to spend the rest of my life with. For me, you are very important. The way you laugh, the way you randomly say your silly thoughts, the way you pout at something you didn’t like—everything about you is special.</span>
+              <span class="letter-paragraph">I love you always for how you are. We had a lot of misunderstandings, challenges, and fights, but we’re still here. I’m so grateful for you, my love. Thank you for always choosing us even if it isn’t easy. At the end of the day, it’s me and you who will always run to each other.</span>
+              <span class="letter-paragraph">I know that having no physical present is disappointing, my love, and I apologize that I don’t have the money to buy the things you want. So I am here writing this and coding for you, to at least let you know that you’re special and very important to me—and to let you know that you are loved. I won’t ever leave you, baby, no matter what it is. I’ll accept the way you treat me because I love you.</span>
+              <span class="letter-paragraph">I feel ashamed right now not being able to take you out to eat somewhere or give you the things you want and like. I want this effort to at least reach you, love. I’m sorry, love, for not being able to give you presents or take you out, po baby. Once again, love, happy birthday. Know that you are loved by me, po. &lt;3</span>
+              <span class="letter-paragraph signature-line"><strong>-from your hubby</strong></span>
+            </span>
+            <span class="love-envelope-back"></span>
+            <span class="love-envelope-flap"></span>
+            <span class="love-envelope-front"></span>
+            <span class="love-envelope-seal">♥</span>
+          </button>
+          <p class="envelope-prompt" id="envelopePrompt">Tap the envelope to open it</p>
+        </div>
+      </section>
+      <section class="birthday-counter-section" id="birthdayCounterSection" aria-labelledby="birthdayCounterTitle">
+        <div class="birthday-counter-panel scroll-reveal">
+          <p class="chapter-icon">🎂</p>
+          <h2 id="birthdayCounterTitle">Time Since You Were Born</h2>
+          <p class="counter-subtitle">Since the day you came into this world...</p>
+          <div class="counter-grid" aria-live="polite">
+            <article class="counter-card"><strong id="birthDaysValue">0</strong><span>Days</span></article>
+            <article class="counter-card"><strong id="birthHoursValue">0</strong><span>Hours</span></article>
+            <article class="counter-card"><strong id="birthMinutesValue">0</strong><span>Minutes</span></article>
+            <article class="counter-card"><strong id="birthSecondsValue">0</strong><span>Seconds</span></article>
+          </div>
+          <!-- ========================================= -->
+          <!-- BIRTHDAY COUNTER MESSAGE — EDIT THIS -->
+          <!-- ========================================= -->
+          <p class="counter-note">And somehow, out of all those seconds, I got lucky enough to spend some of them with you. 💗</p>
+        </div>
+      </section>
+      <section class="love-counter" id="loveCounter" aria-hidden="true" aria-labelledby="counterTitle">
+      <div class="counter-panel">
+        <h2 id="counterTitle">Time Since You Said "YES"</h2>
+        <p class="counter-subtitle">Since the day you became my girlfriend...</p>
+        <div class="counter-grid" aria-live="polite">
+          <article class="counter-card"><strong id="daysValue">0</strong><span>Days</span></article>
+          <article class="counter-card"><strong id="hoursValue">0</strong><span>Hours</span></article>
+          <article class="counter-card"><strong id="minutesValue">0</strong><span>Minutes</span></article>
+          <article class="counter-card"><strong id="secondsValue">0</strong><span>Seconds</span></article>
+        </div>
+          <!-- ========================================= -->
+          <!-- YES COUNTER MESSAGE — EDIT THIS -->
+          <!-- ========================================= -->
+          <p class="counter-note">Every second with you has been a blessing! 💕</p>
+      </div>
+    </section>
+    <section class="memories-section" id="memoriesSection" aria-labelledby="memoriesTitle">
+      <div class="memories-inner">
+        <h2 id="memoriesTitle">📁 Our Precious Memories</h2>
+        <p>Little moments that mean the whole world to me.</p>
+        <div class="memory-grid">
+          <!-- MEMORY PHOTO 01 -->
+          <figure class="memory-card"><img src="b7682e96-fd55-4b35-b2b3-74c466fb6c71.jpg" alt="Memory 1" />
+            <figcaption>Memory 01</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 02 -->
+          <figure class="memory-card"><img src="c56e4111-4322-44af-8b9b-3bb194da2984.jpg" alt="Memory 2" />
+            <figcaption>Memory 02</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 03 -->
+          <figure class="memory-card"><img src="27420ba1-7b1b-4d6a-b5e5-31adc0214657.jpg" alt="Memory 3" />
+            <figcaption>Memory 03</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 04 -->
+          <figure class="memory-card"><img src="1.jpg" alt="Memory 4" />
+            <figcaption>Memory 04</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 05 -->
+          <figure class="memory-card"><img src="493d2ff6-6c39-4e8b-b2e4-abc12385e5dd.jpg" alt="Memory 5" />
+            <figcaption>Memory 05</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 06 -->
+          <figure class="memory-card"><img src="88c810ef-ff49-4f35-8cd2-ac4fd83fe80a.jpg" alt="Memory 6" />
+            <figcaption>Memory 06</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 07 -->
+          <figure class="memory-card"><img src="eb9c0c6e-e343-4405-ae53-11e7ba42422b.jpg" alt="Memory 7" />
+            <figcaption>Memory 07</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 08 -->
+          <figure class="memory-card"><img src="362a9f81-22d3-4ef7-bcc9-bdb6e96abf3e.jpg" alt="Memory 8" />
+            <figcaption>Memory 08</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 09 -->
+          <figure class="memory-card"><img src="2.jpg" alt="Memory 9" />
+            <figcaption>Memory 09</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 10 -->
+          <figure class="memory-card"><img src="3.jpg" alt="Memory 10" />
+            <figcaption>Memory 10</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 11 -->
+          <figure class="memory-card"><img src="4.jpg" alt="Memory 11" />
+            <figcaption>Memory 11</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 12 -->
+          <figure class="memory-card"><img src="5.jpg" alt="Memory 12" />
+            <figcaption>Memory 12</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 13 -->
+          <figure class="memory-card"><img src="6.jpg" alt="Memory 13" />
+            <figcaption>Memory 13</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 14 -->
+          <figure class="memory-card"><img src="7.jpg" alt="Memory 14" />
+            <figcaption>Memory 14</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 15 -->
+          <figure class="memory-card"><img src="8.jpg" alt="Memory 15" />
+            <figcaption>Memory 15</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 16 -->
+          <figure class="memory-card"><img src="9.jpg" alt="Memory 16" />
+            <figcaption>Memory 16</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 17 -->
+          <figure class="memory-card"><img src="10.jpg" alt="Memory 17" />
+            <figcaption>Memory 17</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 18 -->
+          <figure class="memory-card"><img src="11.jpg" alt="Memory 18" />
+            <figcaption>Memory 18</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 19 -->
+          <figure class="memory-card"><img src="12.jpg" alt="Memory 19" />
+            <figcaption>Memory 19</figcaption>
+          </figure>
+          <!-- MEMORY PHOTO 20 -->
+          <figure class="memory-card"><img src="13.jpg" alt="Memory 20" />
+            <figcaption>Memory 20</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" aria-live="polite">
+      <p class="eyebrow">a birthday surprise</p>
+      <h1>For My <em>Wifeyy</em></h1>
+      <p class="instruction" id="instruction">Tap the floating heart to begin</p>
+    </section>
+
+    <section class="magic-garden" id="garden" aria-label="A magical heart garden">
+      <button class="start-heart" id="startHeart" type="button" aria-label="Tap the floating heart to grow a tree">
+        <span class="heart-shape"></span>
+        <span class="heart-hint">Tap me</span>
+      </button>
+      <div class="ground" aria-hidden="true"></div>
+
+      <button class="tree" id="tree" type="button" aria-label="Tap the heart tree" disabled>
+        <span class="tree-shadow"></span><span class="trunk"></span>
+        <span class="branch branch-left"></span><span class="branch branch-right"></span><span
+          class="branch branch-high"></span>
+        <span class="crown crown-one"></span><span class="crown crown-two"></span><span
+          class="crown crown-three"></span>
+        <span class="tree-heart heart-a">♥</span><span class="tree-heart heart-b">♥</span><span
+          class="tree-heart heart-c">♥</span>
+        <span class="tree-heart heart-d">♥</span><span class="tree-heart heart-e">♥</span><span
+          class="tree-heart heart-f">♥</span>
+      </button>
+    </section>
+
+    <section class="surprise" id="surprise" aria-live="polite">
+      <p class="tap-message" id="tapMessage">A little love note found its way to you…</p>
+      <button class="envelope-wrap" id="envelope" type="button" aria-label="Open your birthday letter" disabled>
+        <span class="letter-sheet"><span class="letter-lines"></span><span class="letter-line short"></span><span
+            class="letter-heart">♥</span></span>
+        <span class="envelope-back"></span><span class="envelope-flap"></span><span class="envelope-front"></span><span
+          class="seal">♥</span>
+      </button>
+    </section>
+
+    <article class="full-letter" id="fullLetter" aria-hidden="true">
+      <p class="letter-label">for my favorite person</p>
+      <p class="to">To my beautiful wifeyy,</p>
+      <h2>Happy Birthday,<br /><em>my love.</em></h2>
+      <p>Today is all about celebrating the woman who makes my world softer, brighter, and infinitely more beautiful
+        just by being in it.</p>
+      <p>Thank you for every laugh, every quiet moment, every dream we share, and for being the kind of love I never
+        want to stop choosing.</p>
+      <p>I hope this year brings you as much happiness as you bring into my life. Here’s to every little memory still
+        waiting for us.</p>
+      <div class="signature"><span>Forever yours,</span><strong>Your husband ♥</strong></div>
+    </article>
+
+    <p class="made-with-love">Made with all my love, just for you</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
